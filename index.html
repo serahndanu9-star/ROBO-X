@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVA AI - Intelligent Assistant</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #080b20, #151044, #080b20);
+            color: white;
+            min-height: 100vh;
+            padding: 25px;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 10px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            color: #00eaff;
+            text-shadow: 0 0 20px #00eaff;
+        }
+
+        header p {
+            margin-top: 12px;
+            color: #b9c6ff;
+        }
+
+        .dashboard {
+            max-width: 850px;
+            margin: 20px auto;
+        }
+
+        .ai-panel {
+            background: rgba(255,255,255,0.07);
+            border: 1px solid #00eaff;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 0 25px rgba(0,234,255,0.2);
+            text-align: center;
+        }
+
+        .robot {
+            font-size: 90px;
+            margin: 20px;
+            animation: float 3s infinite ease-in-out;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+
+        .ai-panel h2 {
+            color: #00eaff;
+            margin-bottom: 12px;
+        }
+
+        #ai-response {
+            background: #101a3b;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 25px 0;
+            min-height: 120px;
+            max-height: 350px;
+            overflow-y: auto;
+            line-height: 1.6;
+            color: #d5e6ff;
+            text-align: left;
+        }
+
+        .message {
+            padding: 10px;
+            margin: 8px 0;
+            background: rgba(0,234,255,0.08);
+            border-radius: 8px;
+        }
+
+        .message strong {
+            color: #00eaff;
+        }
+
+        input {
+            width: 100%;
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px solid #00eaff;
+            background: #080e27;
+            color: white;
+            font-size: 16px;
+            outline: none;
+            margin-bottom: 15px;
+        }
+
+        button {
+            padding: 13px 25px;
+            background: #00c8e8;
+            border: none;
+            border-radius: 10px;
+            color: #071020;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 5px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #8af5ff;
+            transform: scale(1.04);
+        }
+
+        #mic-button {
+            background: #a855f7;
+            color: white;
+        }
+
+        #mic-button:hover {
+            background: #d8b4fe;
+        }
+
+        .examples {
+            margin-top: 30px;
+            text-align: left;
+        }
+
+        .examples h3 {
+            color: #00eaff;
+            margin-bottom: 15px;
+        }
+
+        .examples p {
+            color: #c4d0ff;
+            margin: 10px 0;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #8493c9;
+        }
+
+        @media(max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+
+            .ai-panel {
+                padding: 20px;
+            }
+
+            header h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🤖 NOVA AI</h1>
+        <p>THE FUTURE OF INTELLIGENCE</p>
+    </header>
+
+    <main class="dashboard">
+
+        <section class="ai-panel">
+
+            <div class="robot">🤖</div>
+
+            <h2>Your Personal AI Assistant</h2>
+
+            <p>Welcome! I am NOVA. Ask me anything from my available commands.</p>
+
+            <div id="ai-response">
+                <div class="message">
+                    <strong>NOVA:</strong>
+                    Hello! I'm NOVA. Ready to assist you! 🚀
+                </div>
+            </div>
+
+            <input
+                type="text"
+                id="ai-input"
+                placeholder="Ask NOVA something..."
+            >
+
+            <button onclick="askAI()">SEND 🚀</button>
+
+            <button id="mic-button" onclick="startListening()">
+                🎤 SPEAK
+            </button>
+
+            <div class="examples">
+                <h3>Try these commands:</h3>
+                <p>• Hello</p>
+                <p>• What is the time?</p>
+                <p>• What is today's date?</p>
+                <p>• Tell me about robots</p>
+                <p>• How are you?</p>
+                <p>• Help</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 NOVA AI | Built with creativity and code ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html> 
